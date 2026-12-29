@@ -1,52 +1,16 @@
-<p align="center">
-  <img src="assets/header.png" width="100%" alt="X44TO. Роблю OptimaX — оптимізатор Windows, який доводить результат замірами FPS. Без реклами, українською.">
-</p>
-
-Привіт! Я роблю **OptimaX** — безкоштовний оптимізатор Windows 10 і 11 для ігор. Він не просто міняє налаштування, а заміряє FPS до і після, лишає те, що справді допомогло, і повертає будь-яку зміну назад. Без реклами й трекерів, українською.
-
-<sub>🇬🇧 OptimaX is a free Windows 10/11 optimizer for gaming that proves every change with before/after FPS tests and can roll everything back. The repository has an English README.</sub>
-
-## OptimaX
+<img src="https://raw.githubusercontent.com/hatogg/hatogg/output/hero.svg" width="100%" alt="X44TO. Роблю OptimaX: Windows для ігор, швидкість якої доведено замірами">
+<img src="https://raw.githubusercontent.com/hatogg/hatogg/output/about.svg" width="100%" alt="Історія OptimaX від першого коміту в жовтні 2026 до версії 7.9">
+<img src="https://raw.githubusercontent.com/hatogg/hatogg/output/stack.svg" width="100%" alt="Стек: Python, Rust, PyQt6, Kotlin, Android, HTML, CSS, JavaScript, Git, GitHub Actions, Cloudflare, SQLite">
+<img src="https://raw.githubusercontent.com/hatogg/hatogg/output/stats.svg" width="100%" alt="Статистика: коміти, PR, issues, зірки, репозиторії та мови">
+<img src="https://raw.githubusercontent.com/hatogg/hatogg/output/streak.svg" width="100%" alt="Внески на GitHub за останні місяці й серії днів">
+<a href="https://github.com/hatogg/OptimaX-by-X44TO"><img src="https://raw.githubusercontent.com/hatogg/hatogg/output/optimax.svg" width="100%" alt="OptimaX: безкоштовний оптимізатор Windows 10 і 11 із замірами FPS і повним відкатом"></a>
 
 <p align="center">
-  <a href="https://github.com/hatogg/OptimaX-by-X44TO"><img src="assets/optimax.png" width="80%" alt="OptimaX: оптимізація Windows, яку видно в замірах FPS, з відкатом кожної зміни"></a>
+  <a href="https://github.com/hatogg/OptimaX-by-X44TO/releases/latest"><img src="https://raw.githubusercontent.com/hatogg/hatogg/output/btn-download.svg" width="31%" alt="Завантажити OptimaX"></a>
+  <a href="https://optimax.x44to.xyz/"><img src="https://raw.githubusercontent.com/hatogg/hatogg/output/btn-site.svg" width="31%" alt="Сайт OptimaX"></a>
+  <a href="https://t.me/ttx44to"><img src="https://raw.githubusercontent.com/hatogg/hatogg/output/btn-telegram.svg" width="31%" alt="Telegram: @ttx44to"></a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/hatogg/OptimaX-by-X44TO/releases/latest"><img alt="Завантажити OptimaX" src="https://img.shields.io/badge/%D0%97%D0%B0%D0%B2%D0%B0%D0%BD%D1%82%D0%B0%D0%B6%D0%B8%D1%82%D0%B8-OptimaX-5B8CFF?style=for-the-badge&logo=windows&logoColor=white"></a>
-  &nbsp;
-  <a href="https://hatogg.github.io/OptimaX-by-X44TO/"><img alt="Сайт програми" src="https://img.shields.io/badge/%D0%A1%D0%B0%D0%B9%D1%82-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%B8-181D27?style=for-the-badge"></a>
-</p>
+**OptimaX** — безкоштовний оптимізатор Windows 10 і 11 для ігор: заміряє FPS до і після, лишає те, що справді допомогло, і повертає будь-яку зміну назад. Без реклами.
 
-- **Доводить цифрами.** Тест FPS «до і після» і розумна оптимізація, яка сама знаходить і прибирає зміну, з якою стало гірше.
-- **Будь-що можна повернути** — саме до ваших значень, навіть із безпечного режиму.
-- **Hardware Center** — тести й діагностика заліза, FPS-оверлей без ін'єкцій у гру, перевірка ПК перед покупкою.
-- **Ігри на майнінгових картах** P106 / CMP.
-
-## Як я роблю
-
-- **Без реклами й трекерів.** Жодних банерів і збирання даних про вас.
-- **Кожну зміну можна повернути.** OptimaX запам'ятовує, що змінив у системі, і повертає все одним натисканням.
-- **Перевірено на справжній Windows.** Перед кожним релізом GitHub Actions застосовує, перевіряє й відкочує кожну оптимізацію.
-- **Код відкритий.** Можна подивитися, як усе працює, і зібрати самому.
-
-## Інструменти
-
-<p>
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
-  <img alt="Rust" src="https://img.shields.io/badge/Rust-B7410E?style=flat-square&logo=rust&logoColor=white">
-  <img alt="PyQt6" src="https://img.shields.io/badge/PyQt6-41CD52?style=flat-square&logo=qt&logoColor=white">
-  <img alt="Windows" src="https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows&logoColor=white">
-  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white">
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hatogg/hatogg/output/snake-dark.svg">
-    <img alt="Змійка, що з’їдає мої коміти за рік" src="https://raw.githubusercontent.com/hatogg/hatogg/output/snake.svg" width="100%">
-  </picture>
-</p>
-
-<p align="center">
-  <a href="https://t.me/ttx44to"><img alt="Написати в Telegram: @ttx44to" src="https://img.shields.io/badge/Telegram-@ttx44to-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"></a>
-</p>
+<sub>🇬🇧 OptimaX is a free Windows 10/11 optimizer for gaming that proves every change with before/after FPS tests and can roll everything back.</sub>
